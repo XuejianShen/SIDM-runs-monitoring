@@ -24,6 +24,6 @@
 
 ## [Decision requested](reports/2026-12-24/review.md)
 
-Two short tests are ready for review. One checks the cosmological SIDM startup and restart at L14. The other measures the cost of three MPI domain decompositions. Neither has been submitted. The L15 production settings remain open.
+**Update at 23:30 CST.** Both short tests have been submitted and were pending at this check. One tests the cosmological SIDM startup and restart at L14. The other compares three MPI domain decompositions. The next isolated resolution test and L15 production settings remain open for review.
 
 [Browse dated reports](reports/). Times and queue states reflect the last manual check.

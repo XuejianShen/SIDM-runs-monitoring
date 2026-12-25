@@ -1,29 +1,29 @@
 # SIDM run monitoring
 
-**21 December 2026 · 10:51 CST (UTC−6)**
+**24 December 2026 · 22:59 CST (UTC−6)**
 
-[Read the measurements](reports/2026-12-21/README.md) · [Review two open proposals](reports/2026-12-21/review.md)
+[Full report](reports/2026-12-24/README.md) · [Review next steps](reports/2026-12-24/review.md) · [Earlier report](reports/2026-12-21/README.md)
 
-| Run | State at last check | Next evidence |
+| Campaign | Current evidence | Next step |
 | --- | --- | --- |
-| Early · L14 CDM | Queued to resume from z = 0.381 | Final halo mass and contamination at z = 0 |
-| Late · L14 CDM | Recovery queued from z = 1.210 | Successful restart and a new checkpoint |
-| Isolated · NORI SIDM | Four higher-resolution runs queued together | Effect of particle count and softening on the density profile |
+| Early · L14 CDM | Checkpoint at z = 0.0535 | One continuation queued. About 10 compute hours remain. |
+| Late · L14 CDM | Recovery succeeded. Checkpoint at z = 0.5105 | Two segments queued. About 75–80 compute hours remain. |
+| Isolated · NORI | All four runs reached the two density crossings and passed their sampled peaks | Compare sensitivity to softening before extending the runs. |
 
-## [Cosmological controls](reports/2026-12-21/README.md#cosmological-controls)
+## [Cosmological controls](reports/2026-12-24/README.md#cosmological-controls)
 
-At the last common output, z = 1.227, **Early was 31% more massive than Late**. All 16 L14 catalogs checked so far have zero coarse particles within three halo radii of the selected host. The final check at z = 0 is still ahead.
+**All 22 L14 catalogs checked are clean within 3 R₂₀₀c.** The Late merger briefly changes which halo the catalog calls central. Tracking the inner particles recovers the companion 1.80 kpc from the primary at the latest Late output.
 
-![Early and Late halo masses and distances to the nearest coarse particle. The nearest coarse particle stays beyond three halo radii in both runs.](reports/2026-12-21/cosmology.png)
+![Early and Late catalog masses and contamination distances. The hollow point marks a change of center near z = 1.11.](reports/2026-12-24/cosmology.png)
 
-## [Isolated halo](reports/2026-12-21/README.md#isolated-halo)
+## [Isolated halo](reports/2026-12-24/README.md#isolated-halo)
 
-**At Cκ = 0.80, the fluid model peaks within the NORI time range but at 22% lower density.** At the later matched stage, NORI is 31–32% denser in the 0.5–0.75 kpc shell. These results come from the earlier runs with roughly 500,000 particles inside R₂₀₀ and their timestep checks.
+**Halving the softening reduced the shell-density excess to about 26.5% in both seeds.** Doubling particle count alone left the excess near 31%. The conductivity comparison remains sensitive to numerical choices.
 
-![The fluid model peaks at lower density than NORI for all four coefficients. Matched profiles show a growing density excess just outside 0.5 kpc.](reports/2026-12-21/isolated.png)
+![NORI contraction histories and matched shell excess relative to the fluid model for three resolution choices.](reports/2026-12-24/isolated.png)
 
-## Review and history
+## [Decision requested](reports/2026-12-24/review.md)
 
-[Record a decision or request changes](reports/2026-12-21/review.md) on the halo tracking method or the resolution comparison. Both proposals are open.
+Two short tests are ready for review. One checks the cosmological SIDM startup and restart at L14. The other measures the cost of three MPI domain decompositions. Neither has been submitted. The L15 production settings remain open.
 
-[Browse dated reports](reports/). Each report is a snapshot of the evidence available at the stated time. This page updates when a new report is published.
+[Browse dated reports](reports/). Times and queue states reflect the last manual check.

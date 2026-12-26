@@ -11,6 +11,17 @@
 | Early · L14 SIDM | Startup, scattering and restart passed through z = 92.90. | Test dense halo evolution and softening. |
 | Isolated · NORI | Four new 2M runs are queued. | Compare particle counts at 26.26 pc and test 13.13 pc at fixed count. |
 
+## Run settings for review
+
+**Production target · L15** uses 202.11 M☉ per fine particle. The proposed force softening is 20 comoving pc above z = 1 and 10 proper pc thereafter. The softening and SIDM interaction law remain open for review.
+
+| Review | What to check |
+| --- | --- |
+| [Cosmological runs](reports/2026-12-26/cosmology-settings.md) | MUSIC targets and seeds, L11–L15 resolution, AREPO gravity, SIDM test, MPI layouts and output times |
+| [Isolated runs](reports/2026-12-26/isolated-settings.md) | NORI builds, particle counts, softening pairs, timesteps, output clocks and the gravothermal model |
+| [Parameter tables](reports/2026-12-26/parameter-tables.md) | Compare individual build flags and runtime values across cases. |
+| [Record a decision](reports/2026-12-26/review.md) | Identify the run, option, value and conditions for approval or a change. |
+
 ## [Cosmological controls](reports/2026-12-26/README.md#cosmological-controls)
 
 **All 25 L14 catalogs checked are clean within 3 R₂₀₀c.** Early’s final mass is 1.631 × 10¹⁰ M☉. By z = 0.499 the Late central subhalo contained all 2,000 inner particles tagged in the two merger progenitors.

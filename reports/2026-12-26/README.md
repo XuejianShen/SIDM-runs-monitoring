@@ -4,6 +4,12 @@
 
 **Early reached z = 0 and passed the contamination check.** Both development tests finished successfully. Late is still running at z ≈ 0.228 as of 15:53 CST. The remaining integration should take about 41–43 hours, excluding queue delays, based on the timing of the same epochs at L13 scaled to L14. One continuation is queued.
 
+## Run settings
+
+[Cosmology and L15 resolution](cosmology-settings.md) · [NORI and fluid model](isolated-settings.md) · [Build flags and runtime tables](parameter-tables.md) · [Record a decision](review.md)
+
+Settings for completed runs come from saved inputs, runtime records and snapshot metadata. The queued 2M parameters are staged. The L15 values are proposals.
+
 ## Cosmological controls
 
 | L14 CDM host | Catalog | z | M₂₀₀c (10⁹ M☉) | R₂₀₀c (kpc) | Fine particles inside R₂₀₀c | Nearest coarse particle (R₂₀₀c) |

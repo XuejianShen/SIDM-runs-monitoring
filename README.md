@@ -1,15 +1,15 @@
 # SIDM run monitoring
 
-**26 December 2026 · 15:53 CST (UTC−6)**
+**26 December 2026 · 16:39 CST (UTC−6)**
 
 [Full report](reports/2026-12-26/README.md) · [Review next steps](reports/2026-12-26/review.md) · [Earlier report](reports/2026-12-24/README.md)
 
 | Campaign | Current evidence | Next step |
 | --- | --- | --- |
 | Early · L14 CDM | Finished at z = 0 with 10.09 million fine particles inside R₂₀₀c. | Compare final profiles with Late. |
-| Late · L14 CDM | Running at z ≈ 0.228. One continuation is queued. | Allow 41–43 more compute hours plus queue time. Check the final catalog. |
+| Late · L14 CDM | Running at z ≈ 0.223. One continuation is queued. | Allow roughly 40–42 more compute hours plus queue time. Check the final catalog. |
 | Early · L14 SIDM | Startup, scattering and restart passed through z = 92.90. | Test dense halo evolution and softening. |
-| Isolated · NORI | All four runs passed their sampled peaks. | Compare particle counts at fixed 26.26 pc softening. |
+| Isolated · NORI | Four new 2M runs are queued. | Compare particle counts at 26.26 pc and test 13.13 pc at fixed count. |
 
 ## [Cosmological controls](reports/2026-12-26/README.md#cosmological-controls)
 
@@ -23,7 +23,7 @@
 
 ![Timing breakdown for three domain decompositions and four portions of the same trial.](reports/2026-12-26/timing.png)
 
-## [Isolated halo](reports/2026-12-24/README.md#isolated-halo)
+## [Isolated halo](reports/2026-12-26/README.md#isolated-halo-and-storage)
 
 Halving the softening reduced the shell-density excess to about 26.5% in both seeds. Doubling particle count alone left the excess near 31%. The conductivity comparison remains sensitive to numerical choices.
 

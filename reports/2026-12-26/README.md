@@ -48,4 +48,8 @@ The tree timer fell from 961 to 483 seconds. It includes communication and waiti
 
 The [NORI comparison](../2026-12-24/README.md#isolated-halo) is unchanged. The smaller softening still gives a 26–27% shell-density excess relative to the Cκ = 0.80 model at the later crossing. The conductivity question remains open.
 
+**Update at 16:39 CST.** The four new NORI-3d runs are queued together on one H100 node. Each targets two million particles inside R₂₀₀. Seeds 42 and 43 each use 26.26 and 13.13 pc softening. At 26.26 pc we can compare with the 1M runs. The new pair of softenings then measures the force-resolution effect at fixed particle count. Check both rising density crossings before deciding on a continuation.
+
+The initial conditions share positions within each seed pair. Reintegrating the velocity distribution recovers the target density to within 0.0003% across 0.2–0.75 kpc. Errors above 1% occurred only below 4 pc, inside both softenings. Each seed-43 realization has one particle there. No seed-42 particle lies there.
+
 The verified 24 December archive includes all four NORI trajectories through their checkpoints, Early through 012 and Late through 010. Include later catalogs, snapshots, final restart sets and both tests in the next increment after Late reaches z = 0.

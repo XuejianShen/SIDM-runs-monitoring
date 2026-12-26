@@ -2,7 +2,7 @@
 
 [Evidence](README.md) · [Previous review](../2026-12-24/review.md) · [Overview](../../README.md)
 
-Both [December 24 tests](../2026-12-24/review.md) passed their technical checks. The following proposals are open.
+Both [December 24 tests](../2026-12-24/review.md) passed their technical checks. Proposals A and B remain open. The isolated runs in C are queued.
 
 ## A · Repeat the layout comparison
 
@@ -14,7 +14,7 @@ Check the final Late contamination and tracked core at z = 0. Agree on the inter
 
 ## C · Resolve the isolated softening dependence
 
-Keep the four NORI checkpoints. Compare particle counts at fixed 26.26 pc softening using the same two seeds and matched rising density crossings. This tests how much of the remaining shell-density difference depends on particle count. Extending the four post-peak tails can wait.
+**Submitted on 26 December.** The four [2M runs](README.md#isolated-halo-and-storage) use seeds 42 and 43 at both 26.26 and 13.13 pc. Use the same matched rising density crossings as before. Retain the four 1M checkpoints while the new runs are pending.
 
 ## Review record
 

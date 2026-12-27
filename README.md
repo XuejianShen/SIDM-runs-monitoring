@@ -1,15 +1,18 @@
 # SIDM run monitoring
 
-**26 December 2026 · 16:39 CST (UTC−6)**
+**26 December 2026 · 18:03 CST (UTC−6)**
 
 [Full report](reports/2026-12-26/README.md) · [Review next steps](reports/2026-12-26/review.md) · [Earlier report](reports/2026-12-24/README.md)
+
+**[New NORI comparison and LMC parent](reports/2026-12-26/contraction-and-parent.md)** · Density, enclosed mass and velocity dispersion at matched contraction stages.
 
 | Campaign | Current evidence | Next step |
 | --- | --- | --- |
 | Early · L14 CDM | Finished at z = 0 with 10.09 million fine particles inside R₂₀₀c. | Compare final profiles with Late. |
-| Late · L14 CDM | Running at z ≈ 0.223. One continuation is queued. | Allow roughly 40–42 more compute hours plus queue time. Check the final catalog. |
+| Late · L14 CDM | Running at z ≈ 0.214. One continuation is queued. | Check the handoff to the queued continuation. Check the final catalog. |
 | Early · L14 SIDM | Startup, scattering and restart passed through z = 92.90. | Test dense halo evolution and softening. |
-| Isolated · NORI | Four new 2M runs are queued. | Compare particle counts at 26.26 pc and test 13.13 pc at fixed count. |
+| LMC · independent parent | The 512³ IC passed validation. | Evolve the CDM search volume and identify candidate field halos. |
+| Isolated · NORI | Four 2M runs are queued. The 1M shell dispersion differs from the fluid calculation by 2.35–2.86% at the later crossing. | Compare particle counts at 26.26 pc and test 13.13 pc at fixed count. |
 
 ## Run settings for review
 

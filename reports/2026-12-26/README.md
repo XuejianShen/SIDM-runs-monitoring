@@ -4,6 +4,8 @@
 
 **Early reached z = 0 and passed the contamination check.** Both development tests finished successfully. Late is still running at z ≈ 0.228 as of 15:53 CST. The remaining integration should take about 41–43 hours, excluding queue delays, based on the timing of the same epochs at L13 scaled to L14. One continuation is queued.
 
+**18:03 CST update.** [New NORI measurements and independent LMC parent](contraction-and-parent.md) include a density and velocity comparison, the prepared timing jobs and the new parent settings.
+
 ## Run settings
 
 [Cosmology and L15 resolution](cosmology-settings.md) · [NORI and fluid model](isolated-settings.md) · [Build flags and runtime tables](parameter-tables.md) · [Record a decision](review.md)

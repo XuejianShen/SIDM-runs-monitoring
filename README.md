@@ -1,20 +1,23 @@
 # SIDM run monitoring
 
-**26 December 2026 · 18:03 CST (UTC−6)**
+**28 December 2026 · 11:03 CST (UTC−6)**
 
-[Full report](reports/2026-12-26/README.md) · [Review next steps](reports/2026-12-26/review.md) · [Earlier report](reports/2026-12-24/README.md)
+[Current status and retry settings](reports/2026-12-28/README.md) · [Review next steps](reports/2026-12-26/review.md) · [December 26 results](reports/2026-12-26/README.md)
 
 **[New NORI comparison and LMC parent](reports/2026-12-26/contraction-and-parent.md)** · Density, enclosed mass and velocity dispersion at matched contraction stages.
 
 | Campaign | Current evidence | Next step |
 | --- | --- | --- |
 | Early · L14 CDM | Finished at z = 0 with 10.09 million fine particles inside R₂₀₀c. | Compare final profiles with Late. |
-| Late · L14 CDM | Running at z ≈ 0.214. One continuation is queued. | Check the handoff to the queued continuation. Check the final catalog. |
+| Late · L14 CDM | The restart succeeded and reached z ≈ 0.0724. About 15 hours of integration remain. | Verify the final central halo and contamination at z = 0. |
 | Early · L14 SIDM | Startup, scattering and restart passed through z = 92.90. | Test dense halo evolution and softening. |
-| LMC · independent parent | The 512³ IC passed validation. | Evolve the CDM search volume and identify candidate field halos. |
-| Isolated · NORI | Four 2M runs are queued. The 1M shell dispersion differs from the fluid calculation by 2.35–2.86% at the later crossing. | Compare particle counts at 26.26 pc and test 13.13 pc at fixed count. |
+| LMC · independent parent | The 512³ IC passed validation. The SPR run stopped before reading it. | Retry on 8 SKX nodes and identify candidate field halos. |
+| L14 scaling | Both SPR layouts failed at startup. No speedup measurement yet. | Test the revised startup on 8 nodes before 16. Hold 32. |
+| Isolated · NORI | All four 2M inputs passed validation and remain queued. The 1M shell dispersion differs from the fluid calculation by 2.35–2.86% at the later crossing. | Compare particle counts at 26.26 pc and test 13.13 pc at fixed count. |
 
 ## Run settings for review
+
+[December 28 changes](reports/2026-12-28/README.md) cover the new MPI startup option and parent layout. The links below retain the previous settings for comparison.
 
 **Production target · L15** uses 202.11 M☉ per fine particle. The proposed force softening is 20 comoving pc above z = 1 and 10 proper pc thereafter. The softening and SIDM interaction law remain open for review.
 

@@ -4,7 +4,7 @@
 
 ## Late L14 is approaching z = 0
 
-At 12:04 CST, Late had advanced to z ≈ 0.0671 after a successful restart. The most recent checkpoint we inspected had the same step and scale factor on all 192 ranks. The final snapshot and halo catalog are due at z = 0. Check the tracked central halo and contamination within 3 R₂₀₀c before comparing with Early.
+At 12:18 CST, Late had advanced to z ≈ 0.0659 after a successful restart. The most recent checkpoint we inspected had the same step and scale factor on all 192 ranks. The final snapshot and halo catalog are due at z = 0. Check the tracked central halo and contamination within 3 R₂₀₀c before comparing with Early.
 
 We estimate about 14 hours of integration remain based on the noon logs. Scaling L13 timings over matched intervals gives 13.5–14.3 hours. Extrapolating the latest 512–4,096 L14 steps gives 13.8–14.0 hours. Final catalog generation and I/O may add time.
 
@@ -24,12 +24,12 @@ Both timing layouts start CDM and SIDM at a = 0.01 and separately at a = 0.74989
 
 ## NORI paper
 
-[New diagnostics and methods](nori-diagnostics.md) · [Time in the GPU queue and in each simulation](nori-timing.png)
+[Simulation scaling tests](nori-scaling.md) · [GPU time and fluid comparison](nori-diagnostics.md)
 
-At the later contraction stage the 1M runs at 26.26 pc enclose 5 × 10⁸ M☉ at 775–776 pc. The reference fluid prediction is 860 pc. Both seeds agree with the initial fluid radius to within 0.16%.
+The two 1M seeds at 26.26 pc reach 100 times the NFW scale density at 30.07 and 30.34 Gyr. The [NORI paper](https://arxiv.org/html/2610.37768v1#S6) gives about 29.5 Gyr. The peak circular speed is close to the [Yang fit](https://arxiv.org/html/2305.16176v2#S2) through most of the evolution, while its radius moves inward sooner. At the 10,000-fold central density milestone every 1M measurement falls inside the gravitational force support.
 
-![Particle and fluid radii at the same enclosed mass and contraction stage.](mass-coordinate.png)
+![Comparison of the core timing and rotation curves with published particle simulations.](nori-scaling.png)
 
-All four 2M trajectories are still queued together. Input checks passed for both seeds at 26.26 and 13.13 pc. Compare particle counts at fixed softening first, then compare softenings at fixed count. The [density and velocity results](../2026-12-26/contraction-and-parent.md) still use up to 1M particles inside the reference radius. The inferred conductivity remains provisional.
+The four 2M runs are queued together. First compare 1M and 2M at 26.26 pc, then 26.26 and 13.13 pc at 2M. The proposed paired cross-section test will use the same IC realizations for both scattering strengths. Keep [fluid profiles](../2026-12-26/contraction-and-parent.md) as a secondary diagnostic.
 
 [Cosmological settings](../2026-12-26/cosmology-settings.md) · [NORI settings](../2026-12-26/isolated-settings.md) · [Original parameter tables](../2026-12-26/parameter-tables.md)

@@ -4,6 +4,8 @@
 
 [Current status and retry settings](reports/2026-12-28/README.md) · [Review next steps](reports/2026-12-26/review.md) · [December 26 results](reports/2026-12-26/README.md)
 
+**[Core density versus radius](reports/2026-12-28/nori-core-relation.md)** · Four 1M runs compared with the proposed universal relation.
+
 **[NORI against earlier simulations](reports/2026-12-28/nori-scaling.md)** · Core timing, peak circular speed and the radius of that peak.
 
 [GPU time and fluid comparison](reports/2026-12-28/nori-diagnostics.md) · [Previous comparison](reports/2026-12-26/contraction-and-parent.md) · Shell density, enclosed mass, velocity dispersion and the LMC parent volume.
@@ -29,6 +31,12 @@
 | [Isolated runs](reports/2026-12-26/isolated-settings.md) | NORI builds, particle counts, softening pairs, timesteps, output clocks and the gravothermal model |
 | [Parameter tables](reports/2026-12-26/parameter-tables.md) | Compare individual build flags and runtime values across cases. |
 | [Record a decision](reports/2026-12-26/review.md) | Identify the run, option, value and conditions for approval or a change. |
+
+## [Density and radius of the isolated core](reports/2026-12-28/nori-core-relation.md)
+
+Near maximum expansion, the half-density radius is 0.443–0.454 times the initial NFW scale radius. As the core contracts, the log slope of central density against core radius is −2.22 to −2.27. The long-mean-free-path reference is about −2.19. All four runs use the same halo and scattering strength.
+
+![NORI core expansion and contraction, plus a comparison of central density measurements.](reports/2026-12-28/nori-core-relation.png)
 
 ## [Isolated halo against earlier simulations](reports/2026-12-28/nori-scaling.md)
 

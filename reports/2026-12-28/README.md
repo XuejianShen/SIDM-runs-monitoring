@@ -4,15 +4,17 @@
 
 ## Late L14 is approaching z = 0
 
-At 11:03 CST, Late had advanced to z ≈ 0.0724 after a successful restart. The most recent checkpoint we inspected had the same step and scale factor on all 192 ranks. The final snapshot and halo catalog are due at z = 0. Check the tracked central halo and contamination within 3 R₂₀₀c before comparing with Early.
+At 12:04 CST, Late had advanced to z ≈ 0.0671 after a successful restart. The most recent checkpoint we inspected had the same step and scale factor on all 192 ranks. The final snapshot and halo catalog are due at z = 0. Check the tracked central halo and contamination within 3 R₂₀₀c before comparing with Early.
 
-We estimate about 15 hours of integration remain. Scaling L13 timings over matched intervals gives 14.5–15.4 hours. Extrapolating the latest 512–4,096 L14 steps gives 14.9–15.1 hours. Final catalog generation and I/O may add time.
+We estimate about 14 hours of integration remain based on the noon logs. Scaling L13 timings over matched intervals gives 13.5–14.3 hours. Extrapolating the latest 512–4,096 L14 steps gives 13.8–14.0 hours. Final catalog generation and I/O may add time.
 
 ## Three startup failures on SPR
 
 The 8- and 16-node Early L14 benchmarks and the 512³ LMC search volume each reported a bus error after the CPU test and before the first initial-condition read. AREPO next exercises every MPI rank pair. No log shows this exchange finishing. The cause remains open. We have no SPR speedup measurement or LMC host catalog yet.
 
-| Prepared retry | Settings and decision |
+The parent and 8-node benchmark are queued. The 16-node benchmark will run only after a successful 8-node job.
+
+| Submitted retry | Settings and decision |
 | --- | --- |
 | LMC search | Keep the validated 35.41 cMpc CDM volume, seed 726031, PMGRID = 512 and column FFT. Run independently on 8 SKX nodes with 48 ranks each. |
 | Early L14 timing | Use 8 SPR nodes, then 16 only if all four cases pass on 8. Keep 56 ranks per node, 8 domains, top-node factor 3, 1,800 MB per rank and a 20 pc proper cap. Defer 32 nodes. |
@@ -21,6 +23,12 @@ The 8- and 16-node Early L14 benchmarks and the 512³ LMC search volume each rep
 Both timing layouts start CDM and SIDM at a = 0.01 and separately at a = 0.749894. The latter uses an evolved CDM snapshot to measure load. It cannot establish SIDM core evolution. Keep σ/m = 30 cm²/g, η = 0.005, α = 0.0025 and 32 ± 5 neighbors for the timing test.
 
 ## NORI paper
+
+[New diagnostics and methods](nori-diagnostics.md) · [Time in the GPU queue and in each simulation](nori-timing.png)
+
+At the later contraction stage the 1M runs at 26.26 pc enclose 5 × 10⁸ M☉ at 775–776 pc. The reference fluid prediction is 860 pc. Both seeds agree with the initial fluid radius to within 0.16%.
+
+![Particle and fluid radii at the same enclosed mass and contraction stage.](mass-coordinate.png)
 
 All four 2M trajectories are still queued together. Input checks passed for both seeds at 26.26 and 13.13 pc. Compare particle counts at fixed softening first, then compare softenings at fixed count. The [density and velocity results](../2026-12-26/contraction-and-parent.md) still use up to 1M particles inside the reference radius. The inferred conductivity remains provisional.
 

@@ -1,8 +1,8 @@
 # SIDM run monitoring
 
-**28 December 2026 · 12:18 CST (UTC−6)**
+**29 December 2026 · 12:25 CST (UTC−6)**
 
-[Current status and retry settings](reports/2026-12-28/README.md) · [Review next steps](reports/2026-12-26/review.md) · [December 26 results](reports/2026-12-26/README.md)
+[IC verification and final L14 controls](reports/2026-12-29/README.md) · [Review next steps](reports/2026-12-26/review.md) · [December 26 results](reports/2026-12-26/README.md)
 
 **[Core density versus radius](reports/2026-12-28/nori-core-relation.md)** · Four 1M runs compared with the proposed universal relation.
 
@@ -10,14 +10,18 @@
 
 [GPU time and fluid comparison](reports/2026-12-28/nori-diagnostics.md) · [Previous comparison](reports/2026-12-26/contraction-and-parent.md) · Shell density, enclosed mass, velocity dispersion and the LMC parent volume.
 
+**[MUSIC 1 and MUSIC 2](reports/2026-12-29/README.md#could-music2-replace-music-153)** · Same seeds and transfer file, different fine structure. The [independent CLASS check](reports/2026-12-29/README.md#independent-cosmology-check) supports the supplied z = 99 transfer.
+
+![Density contrast in matched regions of the two zooms.](reports/2026-12-29/music-phases.png)
+
 | Campaign | Current evidence | Next step |
 | --- | --- | --- |
-| Early · L14 CDM | Finished at z = 0 with 10.09 million fine particles inside R₂₀₀c. | Compare final profiles with Late. |
-| Late · L14 CDM | The restart succeeded and reached z ≈ 0.0659. About 14 hours of integration remain. | Verify the final central halo and contamination at z = 0. |
+| Early · L14 CDM | Finished at z = 0. The nearest coarse particle lies at 5.392 R₂₀₀c. | Compare final profiles with Late. |
+| Late · L14 CDM | Finished at z = 0. The nearest coarse particle lies at 5.573 R₂₀₀c. | Review matched L15 controls. |
 | Early · L14 SIDM | Startup, scattering and restart passed through z = 92.90. | Test dense halo evolution and softening. |
-| LMC · independent parent | The 512³ IC passed validation. The SPR run stopped before reading it. | The 8-node SKX retry is queued. Identify field halos after it finishes. |
-| L14 scaling | Both SPR layouts failed at startup. No speedup measurement yet. | The 8-node retry is queued. The 16-node run depends on its success. Hold 32. |
-| Isolated · NORI | At 26.26 pc the 1M runs reach 100 times the scale density 2–3% later than the NORI reference. All four 2M cases remain queued. | Check peak radii and core timing at 2M. Compare two cross sections with matched seeds. |
+| LMC · independent parent | The SKX run stopped advancing near z = 3.99. | Investigate the gravity step before restarting. |
+| L14 scaling | The 8-node SPR retry failed a startup memory allocation. The dependent run was cancelled. | Resolve startup before larger tests. |
+| Isolated · NORI | [All 2M controls](reports/2026-12-29/README.md#isolated-nori-controls) reached the planned comparisons. The second cross section is queued. | Measure resolved core trajectories and circular speeds. |
 
 ## Run settings for review
 
@@ -46,13 +50,13 @@ At 26.55 Gyr, our 1M runs give a peak speed 3–4% above [Yang et al. (2024)](ht
 
 [Earlier radius and fluid comparison](reports/2026-12-28/nori-diagnostics.md) · [GPU time](reports/2026-12-28/nori-timing.png)
 
-The last four completed NORI evolution jobs spent about 90% of their combined time waiting for GPUs. Each 1M trajectory reached the later comparison in 48–59 minutes.
+Four NORI evolution jobs reviewed on December 28 spent about 90% of their combined time waiting for GPUs. Each 1M trajectory reached the later comparison in 48–59 minutes.
 
 ![Time spent integrating each 1M run and waiting for a GPU node across five jobs.](reports/2026-12-28/nori-timing.png)
 
-## [Cosmological controls](reports/2026-12-26/README.md#cosmological-controls)
+## [Cosmological controls](reports/2026-12-29/README.md#buffered-l14-cdm-controls)
 
-**All 25 L14 catalogs checked are clean within 3 R₂₀₀c.** Early’s final mass is 1.631 × 10¹⁰ M☉. By z = 0.499 the Late central subhalo contained all 2,000 inner particles tagged in the two merger progenitors.
+**Both final L14 halos are clean within 3 R₂₀₀c.** At z ≈ 3, Early had assembled 39.1% of its final mass and Late had assembled 15.8%. The plot below shows the earlier December 26 snapshot of progress.
 
 ![Halo growth and contamination checks through the final Early catalog and the latest saved Late catalog.](reports/2026-12-26/cosmology.png)
 

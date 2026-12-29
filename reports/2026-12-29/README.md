@@ -1,12 +1,12 @@
 # Zoom initial conditions and final CDM controls
 
-29 December 2026 · [Dashboard](../../README.md) · [Parameter tables](../2026-12-26/parameter-tables.md) · [Review decisions](../2026-12-26/review.md)
+29 December 2026 · [Dashboard](../../README.md) · [SIDM settings and comparisons](sidm-benchmarks.md) · [Parameter tables](../2026-12-26/parameter-tables.md) · [Review decisions](../2026-12-26/review.md)
 
 **Recommendation for review.** Keep MUSIC 1.53 for the matched Early and Late simulations and for refinements of the current LMC parent. MUSIC2 is a useful candidate for a new parent and its own zooms. No production change has been approved.
 
 ## Can we reconstruct the reference initial conditions?
 
-Both supplied L13 recipes ran unchanged with the campaign MUSIC build. Two independent single-thread runs matched all 64 GRAFIC2 files per target byte for byte. At 12 threads the largest absolute differences in the shared L13 displacement and velocity components were 0.000168 ckpc/h and 0.000094 km/s. Use the serial products as the reproducible local reference. Direct comparison with the original author's output remains open.
+Both supplied L13 recipes ran unchanged with the campaign MUSIC build. Two independent single-thread runs matched all 64 GRAFIC2 files per target byte for byte. At 12 threads the largest absolute differences in the shared L13 displacement and velocity components were 0.000168 ckpc/h and 0.000094 km/s. Use the serial products as the reproducible local reference. The supplied files are the complete historical reference. Historical output equality cannot be checked.
 
 | Input or check | Early | Late |
 | --- | ---: | ---: |
@@ -53,7 +53,9 @@ These evolved controls used the [B1.25 settings](../2026-12-26/cosmology-setting
 | Early | 1.631 × 10¹⁰ | 10,085,397 | 5.392 R₂₀₀c | 39.1% | 71.4% |
 | Late | 1.858 × 10¹⁰ | 11,493,161 | 5.573 R₂₀₀c | 15.8% | 84.0% |
 
-The independent 35.41 cMpc LMC parent stopped advancing near z = 3.99. Its launch and the separate scaling tests are under investigation. A candidate extended transfer now covers the L15 corner at k = 7,474 h/Mpc in this box. No host has been selected.
+[Compare with Pippin and Merry](sidm-benchmarks.md#pippin-and-merry-at-redshift-zero) using the z = 0 circular speeds and densities. The [SIDM parameter review](sidm-benchmarks.md) explains the proposed 10 cm²/g test and the existing 30 cm²/g startup run.
+
+The independent 35.41 cMpc LMC parent stopped advancing near z = 3.99. A checkpoint retry is queued. The separate scaling tests remain under investigation. A candidate extended transfer now covers the L15 corner at k = 7,474 h/Mpc in this box. No host has been selected.
 
 ## Isolated NORI controls
 

@@ -1,8 +1,10 @@
 # SIDM run monitoring
 
-**29 December 2026 · 12:25 CST (UTC−6)**
+**29 December 2026 · 16:53 CST (UTC−6)**
 
 [IC verification and final L14 controls](reports/2026-12-29/README.md) · [Review next steps](reports/2026-12-26/review.md) · [December 26 results](reports/2026-12-26/README.md)
+
+**[SIDM settings and comparison simulations](reports/2026-12-29/sidm-benchmarks.md)** · Why the two codes use these parameters and how to compare the dwarfs with Pippin and Merry.
 
 **[Core density versus radius](reports/2026-12-28/nori-core-relation.md)** · Four 1M runs compared with the proposed universal relation.
 
@@ -16,10 +18,10 @@
 
 | Campaign | Current evidence | Next step |
 | --- | --- | --- |
-| Early · L14 CDM | Finished at z = 0. The nearest coarse particle lies at 5.392 R₂₀₀c. | Compare final profiles with Late. |
-| Late · L14 CDM | Finished at z = 0. The nearest coarse particle lies at 5.573 R₂₀₀c. | Review matched L15 controls. |
+| Early · L14 CDM | Finished at z = 0. The nearest coarse particle lies at 5.392 R₂₀₀c. | Review the proposed 10 cm²/g comparison. |
+| Late · L14 CDM | Finished at z = 0. The nearest coarse particle lies at 5.573 R₂₀₀c. | Compare the SIDM response with Early. |
 | Early · L14 SIDM | Startup, scattering and restart passed through z = 92.90. | Test dense halo evolution and softening. |
-| LMC · independent parent | The SKX run stopped advancing near z = 3.99. | Investigate the gravity step before restarting. |
+| LMC · independent parent | The SKX run stopped advancing near z = 3.99. | A checkpoint retry is queued. |
 | L14 scaling | The 8-node SPR retry failed a startup memory allocation. The dependent run was cancelled. | Resolve startup before larger tests. |
 | Isolated · NORI | [All 2M controls](reports/2026-12-29/README.md#isolated-nori-controls) reached the planned comparisons. The second cross section is queued. | Measure resolved core trajectories and circular speeds. |
 
@@ -33,8 +35,15 @@
 | --- | --- |
 | [Cosmological runs](reports/2026-12-26/cosmology-settings.md) | MUSIC targets and seeds, L11–L15 resolution, AREPO gravity, SIDM test, MPI layouts and output times |
 | [Isolated runs](reports/2026-12-26/isolated-settings.md) | NORI builds, particle counts, softening pairs, timesteps, output clocks and the gravothermal model |
+| [SIDM choices](reports/2026-12-29/sidm-benchmarks.md) | Physical cross sections, neighbor counts, timestep limits and the NORI search cap |
 | [Parameter tables](reports/2026-12-26/parameter-tables.md) | Compare individual build flags and runtime values across cases. |
 | [Record a decision](reports/2026-12-26/review.md) | Identify the run, option, value and conditions for approval or a change. |
+
+## [Dwarf zooms compared with Pippin and Merry](reports/2026-12-29/sidm-benchmarks.md#pippin-and-merry-at-redshift-zero)
+
+At 500 pc the final L14 CDM circular speeds are 35.7 km/s for Early and 28.0 km/s for Late. The [published curves](https://arxiv.org/pdf/1412.1477#page=6) give about 23.8 km/s for Pippin and 26.4 km/s for Merry. Only the published pair has evolved SIDM profiles in this comparison.
+
+![CDM profiles for four dwarfs and the SIDM response of Pippin and Merry.](reports/2026-12-29/dwarf-comparison.png)
 
 ## [Density and radius of the isolated core](reports/2026-12-28/nori-core-relation.md)
 

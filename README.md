@@ -1,8 +1,10 @@
 # SIDM run monitoring
 
-**29 December 2026 · 16:53 CST (UTC−6)**
+**29 December 2026 · 17:47 CST (UTC−6)**
 
 [IC verification and final L14 controls](reports/2026-12-29/README.md) · [Review next steps](reports/2026-12-26/review.md) · [December 26 results](reports/2026-12-26/README.md)
+
+**[Public simulations and particle checks](reports/2026-12-29/public-simulations.md)** · Both Halo104 models and all 52 Fischer Q outputs are available. The [diagnostic plot](reports/2026-12-29/public-checks.png) shows the host rotation curves and the isolated collapse.
 
 **[SIDM settings and comparison simulations](reports/2026-12-29/sidm-benchmarks.md)** · Why the two codes use these parameters and how to compare the dwarfs with Pippin and Merry.
 

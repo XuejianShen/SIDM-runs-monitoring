@@ -46,6 +46,8 @@ In the 500k NORI run with seed 43, halving C_SIDM delayed the rising 5 and 6 × 
 
 ## Other simulations we can use
 
+**[Download and validation results](public-simulations.md)** cover both Halo104 snapshots, the tracking catalogs and the full Fischer Q series. They include the contribution from heavier particles at each host’s virial radius.
+
 - **Dwarfs at 1 cm²/g.** [Robles et al. Fig. 3](https://arxiv.org/pdf/1706.07514#page=5) adds four pairs, m10b, m10d, m10f and m10k. Use the thin dark-matter-only profiles. Pippin and Merry also have this case.
 - **Future LMC zooms.** We downloaded and verified the [SIDM Concerto Halo104 catalogs](https://zenodo.org/records/14933624). At z = 0, host Mvir is 9.13 and 8.71 × 10¹⁰ M☉ in CDM and GroupSIDM. Particle snapshots are available. [GroupSIDM](https://arxiv.org/html/2503.10748v2#S2) depends on velocity and angle.
 - **Isolated collapse.** Prioritize the [NORI and AREPO-2 comparison](../2026-12-28/nori-scaling.md). The [NORI](https://arxiv.org/html/2610.37768v1) and [AREPO-2](https://arxiv.org/html/2607.05504v1) papers offer data on request. [Fischer et al.](https://arxiv.org/html/2506.06269v2) provide [50 million particles, ICs and 52 outputs](https://homepages.usm.uni-muenchen.de/mfischer/data/Fischer2025b/isolated/r80_N5e7_RC15_OA5e-4_GT2.5e-2_SL1.0/). Compare scaled core density and radius at matched contraction stages.

@@ -1,8 +1,10 @@
 # SIDM run monitoring
 
-**29 December 2026 · 17:47 CST (UTC−6)**
+**29 December 2026 · 18:06 CST (UTC−6)**
 
 [IC verification and final L14 controls](reports/2026-12-29/README.md) · [Review next steps](reports/2026-12-26/review.md) · [December 26 results](reports/2026-12-26/README.md)
+
+**[Particle comparisons with Fischer Q and Halo104](reports/2026-12-29/particle-comparisons.md)** · The isolated halos reach similar core sizes at different scaled ages. [Both exceed their fluid predictions](reports/2026-12-29/particle-fluid-profiles.png) in a shell just outside the matching radius. [Two nearby cosmological dwarfs](reports/2026-12-29/field-dwarf-comparison.png) show opposite changes in circular speed.
 
 **[Public simulations and particle checks](reports/2026-12-29/public-simulations.md)** · Both Halo104 models and all 52 Fischer Q outputs are available. The [diagnostic plot](reports/2026-12-29/public-checks.png) shows the host rotation curves and the isolated collapse.
 
@@ -25,7 +27,7 @@
 | Early · L14 SIDM | Startup, scattering and restart passed through z = 92.90. | Test dense halo evolution and softening. |
 | LMC · independent parent | The SKX run stopped advancing near z = 3.99. | A checkpoint retry is queued. |
 | L14 scaling | The 8-node SPR retry failed a startup memory allocation. The dependent run was cancelled. | Resolve startup before larger tests. |
-| Isolated · NORI | [All 2M controls](reports/2026-12-29/README.md#isolated-nori-controls) reached the planned comparisons. The second cross section is queued. | Measure resolved core trajectories and circular speeds. |
+| Isolated · NORI | [All 2M controls](reports/2026-12-29/README.md#isolated-nori-controls) reached the planned comparisons. The second cross section is queued. | Compare the two interaction strengths with the matched 1M core trajectories and circular speeds. |
 
 ## Run settings for review
 

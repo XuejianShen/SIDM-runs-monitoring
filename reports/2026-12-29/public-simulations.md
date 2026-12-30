@@ -2,6 +2,8 @@
 
 29 December 2026 · [Dashboard](../../README.md) · [Settings and benchmark selection](sidm-benchmarks.md) · [Parameter tables](../2026-12-26/parameter-tables.md)
 
+**[Particle comparison results](particle-comparisons.md)** include all 52 Fischer Q outputs, all 1,407 NORI 2M outputs and two field dwarf pairs near Halo104.
+
 **Available for analysis.** We retrieved both Halo104 realizations and the complete high-resolution isolated Fischer Q run. All 61 source files (93.1 GB) have a second copy verified by SHA-256. The releases cover different halo masses, environments and interaction laws. The figure shows separate checks of the particle data.
 
 ![The Halo104 CDM and GroupSIDM circular speeds at redshift zero and the time history of the mass inside 50 pc in Fischer Q.](public-checks.png)
@@ -29,4 +31,4 @@ Two neighboring field dwarfs have CDM virial masses of 7.91 and 6.03 × 10⁹ M�
 
 [Darkium](https://www.darkium.org/) provides the [initial conditions, 52 snapshots and energy history](https://homepages.usm.uni-muenchen.de/mfischer/data/Fischer2025b/isolated/r80_N5e7_RC15_OA5e-4_GT2.5e-2_SL1.0/). This OpenGadget3 run has 50 million particles of 55.66 M☉, 1 pc softening and isotropic σᵥ/m = 80 cm²/g. For this angular distribution the stated viscosity cross section equals the total cross section. See [Fischer et al., Table A.1](https://arxiv.org/pdf/2506.06269#page=16).
 
-Each snapshot passed particle-count, ID, mass and finite-value checks. Darkium supplies file sizes. We generated local digests because the directory listed no publisher checksums. The plot measures mass within 50 pc of a shrinking-sphere center. The final two outputs are about 98 Myr apart, during which the enclosed mass rises by a factor of 2.79. This illustrates why resolving the final stages requires denser sampling. Compare NORI at matched contraction stages, allowing for different halo scales and interaction strengths.
+Each snapshot passed particle-count, ID, mass and finite-value checks. Darkium supplies file sizes. We generated local digests because the directory listed no publisher checksums. The plot measures mass within 50 pc of a shrinking-sphere center. The final two outputs are about 98 Myr apart, during which the enclosed mass rises by a factor of 2.79. This illustrates why resolving the final stages requires denser sampling. The [matched comparison](particle-comparisons.md#isolated-halos) uses each halo’s own initial scales and interaction strength.

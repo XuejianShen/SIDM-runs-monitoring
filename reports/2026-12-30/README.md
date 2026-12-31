@@ -20,7 +20,7 @@ Both runs are approved and queued. Each repeats its finished L14 CDM control wit
 
 ## Other runs
 
-- **Isolated halo at 10.06 cm²/g.** Running with NORI for two time-step accuracies. It tests how the evolution scales with cross section.
+- **Isolated halo at 10.06 cm²/g.** Running with NORI for two time-step accuracies. It tests how the evolution scales with cross section. [Now finished and compared](../2026-12-31/README.md).
 - **LMC parent volume.** Running again from its last checkpoint near z = 5.
 
 ## Corrections to earlier reports

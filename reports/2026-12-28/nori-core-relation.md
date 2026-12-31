@@ -36,4 +36,4 @@ Each right-panel symbol represents a run median within a bin. Circles and triang
 
 We discarded central estimates at their count floor or inside 2.8 ε or the median scattering smoothing length. We interpolated the half-density crossing in 0.10 dex shells, requiring at least 100 particles and a resolved inner shell boundary. Widening the shells to 0.16 dex gives slopes from −2.24 to −2.27. Pooling neighboring shells to enforce a decreasing density gives −2.22 to −2.26.
 
-**Next check.** Repeat at 2M, first at fixed 26.26 pc and then at 13.13 pc. Compare the proposed 10.06 and 30 cm²/g runs directly in this plane, keeping expansion and contraction separate. A shared path with different crossing times would isolate a change in the rate of evolution.
+**Next check.** Repeat at 2M, first at fixed 26.26 pc and then at 13.13 pc. Compare the proposed 10.06 and 30 cm²/g runs directly in this plane, keeping expansion and contraction separate. A shared path with different crossing times would isolate a change in the rate of evolution. [The two cross sections are now compared](../2026-12-31/README.md).

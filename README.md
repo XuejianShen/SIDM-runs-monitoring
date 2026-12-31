@@ -1,8 +1,8 @@
 # SIDM run monitoring
 
-**30 December 2026 · 18:30 CST (UTC−6)**
+**31 December 2026 · 01:45 CST (UTC−6)**
 
-**[First L14 SIDM pair and corrections](reports/2026-12-30/README.md)** · [IC verification and final L14 controls](reports/2026-12-29/README.md) · [Review next steps](reports/2026-12-26/review.md) · [December 26 results](reports/2026-12-26/README.md)
+**[Isolated halo at two cross sections](reports/2026-12-31/README.md)** · [First L14 SIDM pair and corrections](reports/2026-12-30/README.md) · [IC verification and final L14 controls](reports/2026-12-29/README.md) · [Review next steps](reports/2026-12-26/review.md) · [December 26 results](reports/2026-12-26/README.md)
 
 **[Particle comparisons with Fischer Q and Halo104](reports/2026-12-29/particle-comparisons.md)** · The isolated halos reach similar core sizes at different scaled ages. [Both exceed their fluid predictions](reports/2026-12-29/particle-fluid-profiles.png) in a shell just outside the matching radius. [Two nearby cosmological dwarfs](reports/2026-12-29/field-dwarf-comparison.png) show opposite changes in circular speed.
 
@@ -25,9 +25,9 @@
 | Early · L14 CDM | Finished at z = 0. The nearest coarse particle lies at 5.392 R₂₀₀c. | Compare with its SIDM run. |
 | Late · L14 CDM | Finished at z = 0. The nearest coarse particle lies at 5.573 R₂₀₀c. | Compare with its SIDM run. |
 | Early and Late · L14 SIDM | [Approved at constant 10 cm²/g](reports/2026-12-30/README.md) and queued. | Measure each halo against its own CDM control. |
-| LMC · independent parent | The first run stopped advancing near z = 3.99. A retry from its last checkpoint is running. | Confirm that it passes z = 3.99, then choose a host. |
+| LMC · independent parent | The first run stopped advancing near z = 3.99. The retry from its last checkpoint has passed that point and reached z ≈ 1.27. | Finish the run, then choose a host. |
 | L14 scaling | The 8-node SPR retry failed a startup memory allocation. The dependent run was cancelled. | Resolve startup before larger tests. |
-| Isolated · NORI | [All 2M controls](reports/2026-12-29/README.md#isolated-nori-controls) reached the planned comparisons. The 10.06 cm²/g run is in progress. | Compare the two interaction strengths with the matched 1M core trajectories and circular speeds. |
+| Isolated · NORI | [All 2M controls](reports/2026-12-29/README.md#isolated-nori-controls) reached the planned comparisons. At [10.06 cm²/g](reports/2026-12-31/README.md) the 1M core contracts along the same path as at 30 cm²/g, 3–4% sooner than exact inverse scaling. | Repeat the comparison at higher resolution. |
 
 ## Run settings for review
 
@@ -51,13 +51,13 @@ At 500 pc the final L14 CDM circular speeds are 35.7 km/s for Early and 28.0 km/
 
 ## [Density and radius of the isolated core](reports/2026-12-28/nori-core-relation.md)
 
-Near maximum expansion, the half-density radius is 0.443–0.454 times the initial NFW scale radius. As the core contracts, the log slope of central density against core radius is −2.22 to −2.27, each with an uncertainty of 0.03–0.04. The long-mean-free-path reference is about −2.19. All four runs use the same halo and scattering strength.
+Near maximum expansion, the half-density radius is 0.443–0.454 times the initial NFW scale radius. As the core contracts, the log slope of central density against core radius is −2.22 to −2.27, each with an uncertainty of 0.03–0.04. The long-mean-free-path reference is about −2.19. All four runs use the same halo and scattering strength. [Runs at 10.06 cm²/g](reports/2026-12-31/README.md) follow the same path.
 
 ![NORI core expansion and contraction, plus a comparison of central density measurements.](reports/2026-12-28/nori-core-relation.png)
 
 ## [Isolated halo against earlier simulations](reports/2026-12-28/nori-scaling.md)
 
-Our 1M runs follow the particle halo of [Yang et al. (2024)](https://arxiv.org/html/2305.16176v2#S2) in both the peak speed and its radius through half of the collapse time. Their fitting formula puts the peak too far out, at 5.0 kpc against 2.6 kpc in NORI at 26.55 Gyr. The dependence on scattering strength is being tested with a second cross section.
+Our 1M runs follow the particle halo of [Yang et al. (2024)](https://arxiv.org/html/2305.16176v2#S2) in both the peak speed and its radius through half of the collapse time. Their fitting formula puts the peak too far out, at 5.0 kpc against 2.6 kpc in NORI at 26.55 Gyr. [A second cross section](reports/2026-12-31/README.md) gives the same peak speed and radius at equal central density.
 
 ![Core timing compared with NORI, circular-speed curves, and peak speeds and radii compared with the particles and fit of Yang et al.](reports/2026-12-28/nori-scaling.png)
 

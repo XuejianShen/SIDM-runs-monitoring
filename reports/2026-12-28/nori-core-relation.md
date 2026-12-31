@@ -19,12 +19,12 @@ The first three numerical columns are medians of six outputs per run from 4 to 6
 | Softening and IC seed | r<sub>core</sub>/rₛ | ρc/ρₛ | σ₁D,c/Vmax,0 | Contraction slope | Outputs in fit |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Published reference | ≈0.45 | ≈2.4 | ≈0.64 | ≈−2.19 | — |
-| 26.26 pc · 42 | 0.454 | 2.33 | 0.637 | −2.22 | 75 |
-| 26.26 pc · 43 | 0.446 | 2.37 | 0.642 | −2.26 | 84 |
-| 52.53 pc · 42 | 0.449 | 2.36 | 0.642 | −2.27 | 93 |
-| 52.53 pc · 43 | 0.443 | 2.39 | 0.639 | −2.25 | 81 |
+| 26.26 pc · 42 | 0.454 | 2.33 | 0.637 | −2.22 ± 0.03 | 75 |
+| 26.26 pc · 43 | 0.446 | 2.37 | 0.642 | −2.26 ± 0.03 | 84 |
+| 52.53 pc · 42 | 0.449 | 2.36 | 0.642 | −2.27 ± 0.04 | 93 |
+| 52.53 pc · 43 | 0.443 | 2.39 | 0.639 | −2.25 ± 0.04 | 81 |
 
-We fitted log density against log radius separately per trajectory, allowing the intercept to vary. Large symbols show medians in six equally spaced log-density bins from 5 to 50 times ρₛ. Equal bin weights limit the influence of the higher output cadence at late times. The 333 outputs are correlated. The ranges describe the four runs, with only two independent IC seeds.
+We fitted log density against log radius separately per trajectory, allowing the intercept to vary. Large symbols show medians in six equally spaced log-density bins from 5 to 50 times ρₛ. Equal bin weights limit the influence of the higher output cadence at late times. The 333 outputs are correlated. The slope uncertainties come from resampling the outputs of each run. Resampling blocks of 5 or 10 neighboring outputs gives 0.03–0.04 as well. The ranges describe the four runs, with only two independent IC seeds.
 
 The [central Knudsen number from AREPO-2 Eq. 47](https://arxiv.org/html/2607.05504v1) spans 1.65–5.84 over this interval. Restricting the calculation to 4–14 times ρₛ with four bins and Kn above 3 gives slopes from −2.21 to −2.29. The [short-mean-free-path transition](https://arxiv.org/pdf/2312.09296#page=7) limits extrapolation to deep collapse.
 

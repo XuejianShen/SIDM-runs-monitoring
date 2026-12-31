@@ -35,7 +35,7 @@ For a 10¹⁰ M☉ halo with σ/m = 30 cm²/g, **Cκ = 0.80 reproduces the timin
 
 ![Four NORI peaks and four fluid peaks, followed by the NORI shell-density excess over the Cκ = 0.80 model at two matched stages.](isolated.png)
 
-**Left.** The vertical band spans the four NORI peak times, 31.44–32.14 Gyr. Fluid peaks occur at 36.075, 33.675, 31.575 and 29.750 Gyr for Cκ = 0.70, 0.75, 0.80 and 0.85 respectively. All four model peaks were bracketed before the fluid solver reached its numerical stopping point.
+**Left.** The vertical band spans the four NORI peak times in every fifth output, 31.44–32.14 Gyr. All outputs give 31.39–32.18 Gyr. Fluid peaks occur at 36.075, 33.675, 31.575 and 29.750 Gyr for Cκ = 0.70, 0.75, 0.80 and 0.85 respectively. All four model peaks were bracketed before the fluid solver reached its numerical stopping point.
 
 **Right.** Match each trajectory on the rising mean density inside 0.5 kpc. Points show the median of three trajectories at the geometric midpoint of each shell. Bands span their range. Positive values mean NORI is denser than the 310-shell Cκ = 0.80 model. The highlighted shell lies just outside the matching aperture.
 
@@ -47,7 +47,7 @@ For a 10¹⁰ M☉ halo with σ/m = 30 cm²/g, **Cκ = 0.80 reproduces the timin
 All densities in the table are in 10⁸ M☉ kpc⁻³. Shell values refer to 0.5–0.75 kpc. Both models lose density there during contraction. The fluid density declines faster.
 
 - The baseline uses N₂₀₀ ≈ 500,000 and 52.53 pc softening. Seeds 42 and 43 each have runs with scattering timestep factors 0.10 and 0.05. Seed 42 at 0.05 lacked saved outputs bracketing the rising crossings. The profile ranges therefore span three trajectories from two independent seeds.
-- Varying Cκ across the tested range changes the matched fluid shell density by less than 0.4%. Doubling the fluid grid to 620 shells shifts the matched profiles by less than 0.7%.
+- Varying Cκ across the tested range changes the matched fluid shell density by less than 0.4% relative to Cκ = 0.80 and by 0.56% from end to end. Doubling the fluid grid to 620 shells shifts the matched profiles by less than 0.7%.
 - Matching instead on the 0.2–0.5 kpc shell at 4.3 × 10⁸ M☉ kpc⁻³ gives a 15.9–18.9% excess in the adjacent shell. This check excludes the inner 0.2 kpc from both measurements.
 
 ### Queued resolution experiment

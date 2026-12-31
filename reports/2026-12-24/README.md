@@ -56,7 +56,7 @@ For a 10¹⁰ M☉ halo with σ/m = 30 cm²/g, compare the mean density in the 0
 | 6 inside 0.5 kpc | 32.2% / 30.6% | 32.1% / 30.2% | 26.6% / 26.4% |
 | 4.3 at 0.2–0.5 kpc | 16.0% / 18.9% | 16.2% / 14.7% | 15.1% / 14.6% |
 
-At the higher stage, doubling particle count at fixed softening changed the excess by less than 0.4 percentage points for each seed. Halving softening at one million particles reduced it by 5.5 and 3.9 percentage points. The earlier stage has a less consistent response. Two seeds cannot establish convergence or isolate the cause of the remaining offset.
+At the higher stage, doubling particle count at fixed softening changed the excess by less than 0.4 percentage points for each seed. Halving softening at one million particles reduced it by 5.5 and 3.9 percentage points. The earlier stage has a less consistent response. Against the 620-shell fluid grid used for the later 2M runs, the 1M values at 26.26 pc and the higher stage are 27.4% and 27.2%. Two seeds cannot establish convergence or isolate the cause of the remaining offset.
 
 ### Peak timing and numerical checks
 

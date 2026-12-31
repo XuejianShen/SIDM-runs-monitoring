@@ -2,9 +2,9 @@
 
 [Dashboard](../../README.md) · [Run settings](../2026-12-26/isolated-settings.md) · [Full parameters](../2026-12-26/parameter-tables.md) · [GPU time and fluid comparison](nori-diagnostics.md)
 
-**At 26.26 pc softening, the central density reaches the NORI reference milestone about 2–3% later than in the paper. The peak circular speed roughly follows an older fit, but its radius moves inward substantially faster.** All four trajectories have the same halo and cross section. They test one point in the proposed scaling relation. Changing mass, concentration or cross section remains to be tested.
+**At 26.26 pc softening, the central density reaches the NORI reference milestone about 2–3% later than in the paper. The peak circular speed and its radius follow the particle halo of [Yang et al. (2024)](https://arxiv.org/html/2305.16176v2#S2). Their fitting formula places the peak too far out.** All four trajectories have the same halo and cross section. They test one point in the proposed scaling relation. Changing mass, concentration or cross section remains to be tested.
 
-![NORI core timing and circular speeds compared with the high-resolution NORI benchmark and Yang et al. prediction.](nori-scaling.png)
+![NORI core timing and circular speeds compared with the high-resolution NORI benchmark and with the particles and fit of Yang et al.](nori-scaling.png)
 
 ## Comparing the same halo with NORI and AREPO-2
 
@@ -33,7 +33,22 @@ We used [Yang et al. (2024), §2](https://arxiv.org/html/2305.16176v2#S2) withou
 
 The lower panels show the two-seed means and ranges from the enclosed-mass circular speed, smoothed with a Gaussian of width 0.04 in ln r. The dotted lines mark the upper right panel, which uses the published density fit integrated in radius. The lower curves use the paper’s separate peak fits.
 
-At 26.55 Gyr, a second centering procedure and a direct search over particle radii give 2.52–2.61 kpc. The speed at 4.99 kpc is still 95.4–95.9% of the peak. The broad maximum amplifies changes in curve shape. Matching the observed Vmax instead of the age still predicts 4.25–4.33 kpc. A simple change of clock cannot align both observables. This is a discrepancy with a fit calibrated on another halo, and we have no raw BM2 trajectory here.
+At 26.55 Gyr, a second centering procedure and a direct search over particle radii give 2.52–2.61 kpc. The speed at 4.99 kpc is still 95.4–95.9% of the peak. The broad maximum amplifies changes in curve shape. Matching the observed Vmax instead of the age still predicts 4.25–4.33 kpc. A simple change of clock cannot align both observables. The discrepancy belongs to the fit, as the published particle profiles show.
+
+### The published particles agree with NORI
+
+We digitized the particle density profiles in [Yang et al., Fig. 1](https://arxiv.org/html/2305.16176v2#S2) and integrated them to get the peak of the circular speed. The table gives its radius relative to the initial value.
+
+| t/tc | Yang et al. particles | NORI, range of four runs | Yang et al. fit |
+| ---: | ---: | ---: | ---: |
+| 0.09 | 0.854 | 0.863–0.878 | 0.995 |
+| 0.18 | 0.825 | 0.817–0.834 | 0.980 |
+| 0.35 | 0.724 | 0.713–0.737 | 0.927 |
+| 0.50 | 0.647 | 0.624–0.642 | 0.857 |
+
+The digitized radii are uncertain by about 3%. The peak speeds agree to about 0.5% at the same four ages. The paper shows no particle profile near t/tc = 0.80, so our radius of 2.6 kpc at 26.55 Gyr has no direct counterpart. At t/tc = 1 their particles give 0.25 and the fit gives 0.49.
+
+*Corrected December 30. The first version presented the inward shift as a difference from earlier simulations.*
 
 ## Next comparison for review
 

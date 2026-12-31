@@ -12,7 +12,7 @@
 
 The [Zenodo release](https://zenodo.org/records/14933624) supplies two z = 0 snapshots, Rockstar and Symfind catalogs, and parametric predictions. All seven Halo104 files matched the published MD5 digests. Both Symfind time grids have 236 entries from z = 19 to 0. **The particle data cover only z = 0.**
 
-All 16 pieces of each snapshot agree on 67,853,710 particles. Both realizations contain the same 43,987,968 unique fine-particle IDs at 6,294 M☉ each. [Nadler et al.](https://arxiv.org/html/2503.10748v2#S2) specify a velocity- and angle-dependent model with σ₀/m = 147.1 cm²/g and w = 120 km/s. Compare these runs with our future LMC sample.
+All 16 pieces of each snapshot agree on 67,853,710 particles. Both realizations contain the same 43,987,968 unique fine-particle IDs at 6,294 M☉ each. [Nadler et al.](https://arxiv.org/html/2503.10748v2#S2) define the model by σ₀/m = 147.1 cm²/g and w = 120 km/s. The [GroupSIDM runs](https://arxiv.org/html/2503.10748v2#S3.SS1) scatter isotropically and use the matching viscosity cross section, which depends on speed. Compare these runs with our future LMC sample.
 
 | Quantity | CDM | GroupSIDM |
 | --- | ---: | ---: |
@@ -21,11 +21,11 @@ All 16 pieces of each snapshot agree on 67,853,710 particles. Both realizations 
 | Nearest heavier particle (kpc) | 0.790 | 1.024 |
 | Heavier mass fraction within 1 kpc | 0.021% | 0% |
 | Heavier fraction by number within Rvir | 0.825% | 0.837% |
-| Heavier mass fraction within Rvir | 6.24% | 6.33% |
+| Heavier share of all mass within Rvir | 6.24% | 6.33% |
 
-We used periodic distances from the catalog centers and included all particles inside each sphere without a binding cut. Type 2 particles are eight times heavier than Type 1. Two independent readers agreed on the counts, one using the ordered particle blocks and the other the particle ID ranges. These fractions describe the contents of geometric spheres. They alone cannot establish a bias in the published halo properties.
+We used periodic distances from the catalog centers and included all particles inside each sphere without a binding cut. Type 2 particles are eight times heavier than Type 1. Two independent readers agreed on the counts, one using the ordered particle blocks and the other the particle ID ranges. These fractions describe the contents of geometric spheres. The [source paper](https://arxiv.org/html/2503.10748v2#S3.SS2) calls the fraction of low-resolution particles negligible without saying whether it counts particles or mass. By number it is below 1% in the host. By mass it is 6%, and 26–27% in neighbor B below. These fractions alone cannot establish a bias in the published halo properties.
 
-Two neighboring field dwarfs have CDM virial masses of 7.91 and 6.03 × 10⁹ M☉. Of the fine particles within each CDM virial radius, 90% and 87% respectively lie within the corresponding GroupSIDM virial radius. Heavier particles supply about 7% and 26–27% of the enclosed virial mass. Use these as exploratory comparisons. Keep [Pippin and Merry](sidm-benchmarks.md#pippin-and-merry-at-redshift-zero) as the primary constant-cross-section dwarf references.
+Two neighboring field dwarfs have CDM virial masses of 7.91 and 6.03 × 10⁹ M☉. Of the fine particles within each CDM virial radius, 90% and 87% respectively lie within the corresponding GroupSIDM virial radius. Heavier particles supply about 7% and 26–27% of all mass inside those radii. Use these as exploratory comparisons. Keep [Pippin and Merry](sidm-benchmarks.md#pippin-and-merry-at-redshift-zero) as the primary constant-cross-section dwarf references.
 
 ## Fischer Q · isolated collapse
 

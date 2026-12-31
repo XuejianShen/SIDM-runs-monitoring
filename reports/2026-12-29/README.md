@@ -15,7 +15,7 @@ Both supplied L13 recipes ran unchanged with the campaign MUSIC build. Two indep
 | Boundary particles | 3,572,131 | 3,766,956 |
 | Matched particles in the AREPO export | 7,163,339 | 8,876,428 |
 
-The reference uses a 38 cMpc/h periodic volume, levels 7–13, transfer grid minimum 8, seeds 5101–5107, an unexpanded ellipsoid, padding 16, overlap 4, dark matter only and 2LPT at z = 99. Each finest particle represents 12,935 M☉. The campaign build handles legacy density-only tables and writes the converted AREPO box size.
+The reference uses a 38 cMpc/h periodic volume, levels 7–13, transfer grid minimum 8, seeds 5101–5107 for Early and 6239–6245 for Late, an unexpanded ellipsoid, padding 16, overlap 4, dark matter only and 2LPT at z = 99. Each finest particle represents 12,935 M☉. The campaign build handles legacy density-only tables and writes the converted AREPO box size.
 
 The GRAFIC2 writer requests extra mesh padding. An isolated comparison build enabled the same padding for AREPO. After periodic wrapping and unit conversion, all particle positions and velocities agreed with the regenerated single-precision grids within 0.000008 ckpc/h and 0.000004 km/s per component. These new ICs have no evolution or contamination measurement.
 
@@ -66,4 +66,4 @@ All four 2M cases sampled the three planned rising-density comparisons and check
 | 26.2646 pc | 30.038–30.098 Gyr | 30.331–30.396 Gyr | 27.9–28.6% |
 | 13.1323 pc | 29.996–30.014 Gyr | 30.266–30.316 Gyr | 26.0–27.0% |
 
-The crossings use mean density inside 0.5 kpc in M☉/kpc³. The excess compares the 0.5–0.75 kpc shell with the 620-shell Cκ = 0.80 fluid trajectory. Halving the softening leaves a substantial difference. Two seeds and two to six outputs after the sampled maximum provide limited evidence for the late decline. Prioritize resolved core and circular-speed scaling across cross sections before fitting conduction.
+The crossings use mean density inside 0.5 kpc in M☉/kpc³. The excess compares the 0.5–0.75 kpc shell with the 620-shell Cκ = 0.80 fluid trajectory. On the same fluid grid the 1M runs at 26.26 pc give 27.4% and 27.2%, so doubling the particle number changes the excess by 0.5 and 1.4 percentage points. Halving the softening leaves a substantial difference. Two seeds and two to six outputs after the sampled maximum provide limited evidence for the late decline. Prioritize resolved core and circular-speed scaling across cross sections before fitting conduction.

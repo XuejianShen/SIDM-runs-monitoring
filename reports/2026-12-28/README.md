@@ -28,7 +28,7 @@ Both timing layouts start CDM and SIDM at a = 0.01 and separately at a = 0.74989
 
 [Simulation scaling tests](nori-scaling.md) · [GPU time and fluid comparison](nori-diagnostics.md)
 
-The two 1M seeds at 26.26 pc reach 100 times the NFW scale density at 30.07 and 30.34 Gyr. The [NORI paper](https://arxiv.org/html/2610.37768v1#S6) gives about 29.5 Gyr. The peak circular speed is close to the [Yang fit](https://arxiv.org/html/2305.16176v2#S2) through most of the evolution, while its radius moves inward sooner. At the 10,000-fold central density milestone every 1M measurement falls inside the gravitational force support.
+The two 1M seeds at 26.26 pc reach 100 times the NFW scale density at 30.07 and 30.34 Gyr. The [NORI paper](https://arxiv.org/html/2610.37768v1#S6) gives about 29.5 Gyr. The peak circular speed and its radius follow the [particles of Yang et al.](nori-scaling.md#the-published-particles-agree-with-nori) through half the collapse time. Their fit places the peak too far out. At the 10,000-fold central density milestone every 1M measurement falls inside the gravitational force support.
 
 ![Comparison of the core timing and rotation curves with published particle simulations.](nori-scaling.png)
 
